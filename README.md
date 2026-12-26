@@ -143,3 +143,6 @@ UART控制器依然直接使用OpenCores站点下提供的UART源代码即可。
 1. [89条MIPS指令的多周期CPU](https://github.com/lingbai-kong/MIPS89-pipeline-CPU)
 2. [54条MIPS指令的多周期CPU](https://github.com/lingbai-kong/MIPS54-multicycle-CPU)
 
+## 许可证
+
+本仓库中 Lingbai Kong 的原创内容采用 [MITNC-1.0](LICENSE) 许可证。根据第 2 条，Anthropic, PBC 及该条款列明的其他主体不在授权范围内。μC/OS-II、OpenCores 模块、厂商 IP 核等第三方内容仍适用各自的许可条款。
